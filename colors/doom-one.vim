@@ -136,7 +136,7 @@ call s:h('NormalPopupSubtle', s:base6,        s:bg_popup)
 call s:h('NormalText',        s:fg,           'none')
 hi! link NormalNC Normal
 
-call s:h('Cursor',           '', s:base0,  'reverse')
+call s:h('Cursor',           s:blue, s:base0,  'reverse')
 call s:h('SecondaryCursor',  '', s:highlight, 'none')
 
 call s:h('Folded',           s:base7,  s:bg_highlight, 'none')
